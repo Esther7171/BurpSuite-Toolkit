@@ -55,7 +55,7 @@ This repository includes installation guides, compatibility details, and practic
 | Ubuntu | 64-bit | ✅ Tested |
 | Kali Linux | 64-bit | ✅ Tested |
 | Linux Mint | 64-bit | ✅ Tested |
-| macOS | Apple Silicon (ARM64) | 🟡 Pending Testing |
+| macOS | Apple Silicon (ARM64) | ✅ Tested |
 
 **Java versions tested:** Java 21 and Java 25.
 
