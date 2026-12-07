@@ -61,8 +61,6 @@ This repository includes installation guides, compatibility details, and practic
 
 **Reported compatibility range:** Java 11–26 (not every version individually tested).
 
-macOS testing is still pending. Unfortunately, the Mac left this world before testing could begin. 💀
-
 ## What's New in v1.0.0
 
 ### New Features
@@ -84,6 +82,7 @@ macOS testing is still pending. Unfortunately, the Mac left this world before te
 |---|---|
 | **Windows 10 / 11** | [View Guide](#windows-installation) |
 | **Ubuntu / Kali Linux** | [View Linux Guide](https://github.com/Esther7171/BurpSuite-Toolkit/tree/main/doc/Setup-guide/Ubuntu#how-to-set-up-burp-suite-professional-on-ubuntu) |
+| **MacOS** (ARM64) | [View Linux Guide]() |
 ---
 
 ### Windows
