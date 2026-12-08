@@ -82,7 +82,7 @@ This repository includes installation guides, compatibility details, and practic
 |---|---|
 | **Windows 10 / 11** | [View Guide](#windows-installation) |
 | **Ubuntu / Kali Linux** | [View Linux Guide](https://github.com/Esther7171/BurpSuite-Toolkit/tree/main/doc/Setup-guide/Ubuntu#how-to-set-up-burp-suite-professional-on-ubuntu) |
-| **MacOS** (ARM64) | [View Linux Guide]() |
+| **MacOS** (ARM64) | [View Linux Guide](https://github.com/Esther7171/BurpSuite-Toolkit/blob/main/doc/Setup-guide/macOS/Readme%2C.md) |
 ---
 
 ### Windows
