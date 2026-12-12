@@ -1,10 +1,10 @@
 # How to Install Burp Suite on macOS | Setup Guide
 
-![Platform](https://img.shields.io/badge/Platform-macOS-black?logo=apple)
-![Java](https://img.shields.io/badge/Java-25-orange?logo=openjdk)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-Professional-orange?logo=burpsuite)
-![Guide](https://img.shields.io/badge/Guide-Beginner%20Friendly-success)
-![Purpose](https://img.shields.io/badge/Purpose-Educational-blue)
+![Platform](https://img.shields.io/badge/Platform-macOS-2D2D2D?style=plastic&logo=apple&logoColor=white)
+![Java](https://img.shields.io/badge/Java-25-ED8B00?style=plastic&logo=openjdk&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-Professional-FF6633?style=plastic&logo=burpsuite&logoColor=white)
+![Guide](https://img.shields.io/badge/Guide-Beginner%20Friendly-2E8B57?style=plastic&logo=readthedocs&logoColor=white)
+![Purpose](https://img.shields.io/badge/Purpose-Educational-007EC6?style=plastic&logo=academia&logoColor=white)
 
 A beginner-friendly guide to installing and setting up **Burp Suite on macOS** for web application penetration testing.
 
