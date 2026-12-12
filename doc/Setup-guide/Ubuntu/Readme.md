@@ -2,6 +2,9 @@
 
 ![Tested](https://img.shields.io/badge/Tested-Ubuntu%2026.04.1%20LTS-2D2D2D?style=flat&logo=ubuntu&logoColor=E95420)
 ![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-Professional-FF6633?style=flat&logo=burpsuite&logoColor=FF6633)
+![Guide](https://img.shields.io/badge/Guide-Beginner_Friendly-2E8B57?style=flat)
+![Purpose](https://img.shields.io/badge/Purpose-Educational-007EC6?style=flat)
 ![Package](https://img.shields.io/badge/Package-JAR-2D2D2D?style=flat&logo=java&logoColor=white)
 
 A beginner-friendly, step-by-step guide to installing and configuring Burp Suite on Ubuntu.
